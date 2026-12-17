@@ -48,7 +48,7 @@ $(APPNAME)_LIBS += asubFunctions
 #$(APPNAME)_LIBS += xxx
 $(APPNAME)_LIBS +=  asyn zlib efsw libjson pcrecpp pcre pugixml
 
-$(APPNAME)_LIBS_WIN32 += libcurl oncrpc
+$(APPNAME)_LIBS_WIN32 += libcurl libssl libcrypto oncrpc
 $(APPNAME)_SYS_LIBS_Linux += curl
 
 # isisdaeTest_registerRecordDeviceDriver.cpp derives from isisdaeTest.dbd
